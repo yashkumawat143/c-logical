@@ -1,0 +1,180 @@
+
+### 🔹 **Basic “if-else” Statement Questions**
+
+1. **Positive or Negative Number**
+   Write a C program to check whether a number is positive or negative.
+
+
+#include<stdio.h>
+int main(){
+    int p;
+    printf("enter the value ");
+    scanf("%d",&p);
+    if(p>0){
+        printf("it is positive");
+    }
+    else{
+        printf("it is negative");
+    }
+ 
+    return 0;
+}
+
+
+2. **Even or Odd Number**
+   Write a C program to check whether a number is even or odd.
+
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n%2==0){
+        printf("the value is even ");
+    }
+    else{
+        printf("the value is odd");
+    }
+ 
+    return 0;
+}
+
+3. **Pass or Fail**
+   Write a C program to check if a student has passed or failed.
+   *(Pass if marks ≥ 40, otherwise Fail)*
+ 
+
+   #include<stdio.h>
+int main(){
+    int marks;
+    printf("enter the value");
+    scanf("%d",&marks);
+    if(marks>=40){
+        printf("the student has been pass");
+    }
+    else{
+        printf("the student has been fail");
+    }
+    return 0;
+}
+
+
+4. **Voting Eligibility**
+   Write a C program to check if a person is eligible to vote or not.
+   *(Eligible if age ≥ 18)*
+
+#include<stdio.h>
+int main(){
+    int age;
+    printf("emter the value");
+    scanf("%d",&age);
+    if(age>=18){
+        printf("able for vote");
+    }
+    else {
+        printf("not able for vote");
+    }
+    return 0;
+}
+
+5. **Greatest of Two Numbers**
+   Write a C program to find which number is greater between two numbers.
+
+
+#include<stdio.h>
+int main(){
+    int a,b;
+    printf("enter the value");
+    scanf("%d %d",&a,&b);
+    if(a>b){
+        printf("the a is greater then b");
+        
+    }
+    else{
+        printf("the b is greater then a");
+    }
+    
+    return 0;
+}
+
+
+6. **Check Divisibility by 5**
+   Write a C program to check if a number is divisible by 5 or not.
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n%5==0){
+        printf("the number is divisible by 5");
+    }
+    else{
+        printf("the number is not divisible by 5");
+    }
+    return 0;
+}
+
+
+8. **Leap Year Check (Simple)**
+   Write a C program to check whether a year is a leap year or not (divisible by 4).
+
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n%4==0){
+        printf("it is a leap year");
+    }
+    else{
+        printf("it is a normal year");
+    }
+ 
+    return 0;
+}
+
+9. **Number Sign Check**
+   Write a C program to check whether a number is positive,negative .
+
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>0){
+        printf("the value is positive");
+        
+    }
+    else{
+        printf("the value is negative");
+    }
+    
+    return 0;
+}
+
+
+10. **Eligible for Discount**
+    Write a C program to check if a customer gets a discount.
+    *(If purchase amount ≥ 1000 → “Discount available”, else “No discount”)*
+
+
+#include<stdio.h>
+int main(){
+    int amount;
+    printf("enter the value");
+    scanf("%d",&amount);
+    if(amount>=1000){
+        printf("you have discount");
+    }
+    else{
+        printf("you have no discount");
+    }
+    
+    return 0;
+}
+
+
+
