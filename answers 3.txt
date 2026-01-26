@@ -1,0 +1,1524 @@
+
+
+
+
+
+
+### 🔹 **Basic Level Questions**
+
+1. **Number Comparison:**
+   Write a program that takes two numbers as input and prints which number is greater or if they are equal.
+
+
+#include<stdio.h>
+int main(){
+    int a,b;
+    printf("enter the value");
+    scanf("%d %d",&a,&b);
+    if(a>b){
+        printf("the a is greater then b");
+ 
+    }
+    else if(a==b){
+        printf("the both are equal");
+    }
+    else{
+        printf("the b is greater then a");
+    }
+ 
+    return 0;
+}
+
+
+2. **Grade Calculator:**
+   Write a program that takes a student's marks as input and prints the grade based on these conditions:
+
+   * 90–100 → A
+   * 80–89 → B
+   * 70–79 → C
+   * 60–69 → D
+   * Below 60 → F
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<100 && n>90){
+        printf("you achive A");
+    }
+    else if(n>80 && n<89){
+        printf("you achive B");
+    }
+    else if(n>70 && n<79){
+        printf("you achive C");
+ 
+    }
+    else if(n>60 && n<69){
+        printf("you achive D");
+    }
+    else{
+        printf("bello 60 you fail");
+    }
+ 
+    return 0;
+}
+
+
+
+3. **Positive, Negative, or Zero:**
+   Write a program to check whether a number is positive, negative, or zero.
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>0){
+        printf("the value is positive");
+    }
+    else if(n==0){
+        printf("the value is zero");
+    }
+    else{
+        printf("the value is negative");
+    }
+ 
+    return 0;
+}
+
+4. **Largest of Three Numbers:**
+   Write a program to find the largest of three numbers using `if...else if...else`.
+
+#include<stdio.h>
+int main(){
+    int a,b,c;
+    printf("enter the value");
+    scanf("%d %d %d",&a,&b,&c);
+    if(a>b && a>c){
+        printf("the a is greter then both");
+    }
+    else if(b>a && b>c){
+        printf("the b is greter then both");
+    }
+    else if(c>a && c>b){
+        printf("the c is greater then both");
+    }
+    else{
+        printf("not value");
+    }
+ 
+    return 0;
+}
+
+5. **Temperature Message:**
+   Write a program that prints messages based on temperature:
+
+   * Above 30 → “It’s hot!”
+   * Between 20 and 30 → “It’s warm.”
+   * Below 20 → “It’s cold.”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>30){
+        printf("so it is hot");
+ 
+ 
+    }
+    else if(n>20 && n<30){
+ 
+        printf("so it warm");
+    }
+    else if(n<20){
+        printf("so it is cold");
+    }
+ 
+    return 0;
+}
+
+6. **Day of the Week:**
+   Write a program that takes a number (1–7) as input and prints the corresponding day of the week.
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n==1){
+        printf("monday");
+    }
+    else if(n==2){
+        printf("tuesday");
+    }
+    else if(n==3){
+        printf("wednesday");
+    }
+    else if(n==4){
+        printf("thursday");
+    }
+    else if(n==5){
+        printf("friday");
+    }
+    else if(n==6){
+        printf("saturday");
+    }
+    else if(n==7){
+        printf("sunday");
+    }
+    else {
+        printf("chose betweem 1-7");
+    }
+ 
+ 
+    return 0;
+}
+
+
+
+7. **Electricity Bill Calculation:**
+   Write a program that calculates the electricity bill using these rules:
+
+   * For units ≤ 100 → ₹1 per unit
+   * For 101–200 → ₹2 per unit
+   * Above 200 → ₹3 per unit
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the unit");
+    scanf("%d",&n);
+    if(n<=100){
+        printf("per unit 1rup.");
+    }
+    else if(n>101 && n<200){
+        printf("2rup. per unit");
+    }
+    else if(n>200){
+        printf("3rup. per unit");
+    }
+    else{
+        printf("no unit");
+    }
+ 
+    return 0;
+}
+
+8. **BMI Category:**
+   Write a program to input BMI value and print:
+
+   * BMI < 18.5 → Underweight
+   * 18.5 ≤ BMI < 25 → Normal
+   * 25 ≤ BMI < 30 → Overweight
+   * BMI ≥ 30 → Obese
+
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<18.5){
+        printf("underweight");
+    }
+    else if(18.5<=n && n<25){
+        printf("normal");
+    }
+    else if(25<=n && n<30){
+        printf("over weight");
+    }
+    else if(n>=30){
+        printf("obese");
+    }
+    else{
+        printf("no weighr");
+    }
+ 
+ 
+    return 0;
+}
+
+
+
+Here are **more `if...else if...else` questions** — ranging from easy to slightly tricky — perfect for practice and exams 👇
+
+---
+
+### 🔹 **Basic Practice Questions**
+1. **Check Character Type:**
+   Write a program to check whether a character is a vowel, consonant, digit, or special character.
+#include<stdio.h>
+int main(){
+    char n;
+    printf("enter the value");
+    scanf("%c",&n);
+    if(n=='a' || n=='e' || n=='i' || n=='o' || n=='u'){
+        printf("the vowels");
+    }
+    else{
+        printf("consonants");
+    }
+ 
+    return 0;
+}
+
+
+
+2. **Even or Odd + Range Check:**
+   Take a number as input.
+
+   * If even and between 1–50 → print “Even in range.”
+   * If even and above 50 → print “Even above range.”
+   * If odd → print “Odd number.”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n%2==0 && n<50){
+        printf("even in range");
+    }
+    else if(n%2==0 && n>50){
+        printf("the even number in above range");
+    }
+    else{
+        printf("the odd number");
+    }
+ 
+    return 0;
+}
+
+
+
+
+
+4. **Traffic Light System:**
+   Input a color (Red, Yellow, Green).
+
+   * Red → “Stop”
+   * Yellow → “Ready”
+   * Green → “Go”
+   * Otherwise → “Invalid color”
+
+
+
+5. **Marks Classification:**
+   Input student marks and display:
+
+   * 85–100 → Excellent
+   * 70–84 → Very Good
+   * 55–69 → Good
+   * 40–54 → Pass
+   * Below 40 → Fail
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>85 && n<100){
+        printf("excellent");
+    }
+    else if(n>70 && n<84){
+        printf("very good");
+    }
+    else if(n>55 && n<69){
+        printf("good");
+    }
+    else if(n>40 && n<54){
+        printf("pass");
+    }
+    else{
+        printf("bellow 40 fail");
+    }
+    return 0;
+}
+
+6. **Age Category:**
+   Input age and print category:
+
+   * Below 13 → Child
+   * 13–19 → Teenager
+   * 20–59 → Adult
+   * 60 and above → Senior Citizen
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<13){
+        printf("child");
+ 
+    }
+    else if(n>13 && n<19){
+        printf("teenage");
+    }
+    else if(n>20 && n<59){
+        printf("adult");
+    }
+    else{
+        printf("above 60 is senio citizen");
+    }
+ 
+    return 0;
+}
+
+7. **Discount Calculation:**
+   Input total purchase amount:
+
+   * Below 1000 → No discount
+   * 1000–5000 → 10% discount
+   * Above 5000 → 20% discount
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<1000){
+        printf("no disscount");
+    }
+    else if(n>1000 && n<5000){
+        printf("10 percent discount");
+    }
+    else{
+        printf("20 percent disscount");
+    }
+    return 0;
+}
+
+8. **Month Days Finder:**
+   Input month number (1–12) and print how many days are in that month.
+
+
+#include<stdio.h>
+int main(){
+    int choice;
+    printf("enter the value");
+    scanf("%d",&choice);
+    if(choice==1){
+        printf("january , it have 31 days");
+    }
+    else if(choice==2){
+        printf("february , it have 29 days");
+    }
+    else if(choice==3){
+        printf(" march , it have 31 days ");
+    }
+    else if(choice==4){
+        printf("april , it havw 30 days");
+    }
+    else if(choice==5){
+        printf("may, it have 31 days");
+    }
+    else if(choice==6){
+        printf("june , it have 30 days");
+    }
+    else if(choice==7){
+        printf("july , it have 31 days");
+    }
+    else if(choice==8){
+        printf("august , it have 31 days");
+    }
+    else if(choice==9){
+        printf("september, it have 30 days");
+    }
+    else if(choice==10){
+        printf("october , it have 31 days");
+    }
+    else if(choice==11){
+        printf("november , it have 30 days");
+ 
+    }
+    else if(choice==12){
+        printf("december, it have 31 days");
+    }
+    else {
+        printf("choice between 1 - 12");
+    }
+ 
+    return 0;
+}
+
+
+
+
+
+
+
+
+### 🔹 **Medium-Level Practice**
+
+11. **Menu-Driven Food Program:**
+    Input choice number:
+
+    * 1 → Pizza
+    * 2 → Burger
+    * 3 → Pasta
+    * Otherwise → Invalid choice
+#include<stdio.h>
+int main(){
+    int choice;
+    printf("enter the value");
+    scanf("%d",&choice);
+    if(choice==1){
+        printf("you choice pizza");
+    }
+    else if(choice==2){
+        printf("you choice burger");
+    }
+    else if(choice==3){
+        printf("you choice pasta");
+    }
+    else{
+        printf("invalid choice");
+    }
+ 
+    return 0;
+}
+
+12. **Income Tax Calculator:**
+    Input income amount:
+
+    * Up to ₹2.5 lakh → No tax
+    * ₹2.5–5 lakh → 5%
+    * ₹5–10 lakh → 20%
+    * Above ₹10 lakh → 30%
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<2.5){
+        printf("no tax");
+    }
+    else if(n>2.5 && n<5){
+        printf("5 percent tax");
+    }
+    else if(n>5 && n<10){
+        printf("20 percent tax");
+    }
+    else{
+        printf("up to 10 percent, then you give 30 percent tax");
+    }
+ 
+    return 0;
+}
+
+
+
+
+
+Perfect 👍 — here’s a **fresh new list** of `if...else if...else` questions (none repeated from before).
+These will help you think logically and get stronger in C programming. 💪
+
+---
+
+### 🟢 **New and Unique `if...else if...else` Questions**
+
+1. **Leap Year with Century Check:**
+   Write a program to check whether a year is a leap year and also print whether it’s a century year or not.
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n%4==0){
+        printf("it is a leap year");
+    }
+    else {
+        printf("it is not a leap year");
+    }
+ 
+ 
+    return 0;
+}
+
+
+2. **Number Range Identifier:**
+   Input a number and print:
+
+   * Less than 0 → Negative
+   * 0–10 → Small number
+   * 11–100 → Medium number
+   * Above 100 → Large number
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<0){
+        printf("negative");
+    }
+    else if(n>0 && n<10){
+        printf("small number");
+    }
+    else if(n>11 && n<100){
+        printf("medium number");
+    }
+    else {
+        printf("large number");
+    }
+ 
+    return 0;
+}
+
+3. **Password Strength Checker:**
+   Input the length of a password (number).
+
+   * Less than 6 → “Weak”
+   * 6–10 → “Medium”
+   * Greater than 10 → “Strong”
+
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value ");
+    scanf("%d",&n);
+    if(n<6){
+        printf("weak");
+    }
+    else if(n>6 && n<10){
+        printf("medium");
+    }
+    else if(n>10){
+        printf("strong");
+    }
+ 
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+5. **Blood Donation Eligibility:**
+   Input age and weight.
+
+   * If age < 18 → “Not eligible (underage)”
+   * Else if weight < 50 → “Not eligible (underweight)”
+   * Else → “Eligible to donate blood.”
+
+
+
+6. **Internet Speed Checker:**
+   Input internet speed (in Mbps).
+
+   * < 5 → “Slow”
+   * 5–20 → “Average”
+   * 21–100 → “Fast”
+   * > 100 → “Very Fast”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<5){
+        printf("slow internet speed");
+    }
+    else if(n>5 && n<20){
+        printf("average internet speed");
+    }
+    else if(n>21 && n<100){
+        printf("fast internet spees");
+    }
+    else{
+        printf("very fast");
+    }
+ 
+    return 0;
+}
+7. **Water Level Monitor:**
+   Input tank water level (in %).
+
+   * < 25 → “Refill immediately!”
+   * 25–60 → “Half full.”
+   * 61–90 → “Almost full.”
+   * > 90 → “Tank full — stop supply.”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<25){
+        printf("refill emmediately");
+    }
+    else if(n>25 && n<60){
+        printf("half full");
+    }
+    else if(n>61 && n<90){
+        printf("almost full");
+    }
+    else{
+        printf("tank full , stop supply");
+    }
+    return 0;
+}
+
+8. **BMI Health Suggestion:**
+   Input BMI and print health suggestion:
+
+   * < 18.5 → “Eat more nutritious food.”
+   * 18.5–24.9 → “You’re fit!”
+   * 25–29.9 → “Exercise regularly.”
+   * ≥ 30 → “Consult a doctor.”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<18.5){
+        printf("eat more nutritious food");
+    }
+ 
+    else if(n>18.5 && n<24.9){
+        printf("you are fit");
+    }
+    else if(n>25 && n<29.9){
+        printf("exercise regularly");
+    }
+    else {
+        printf("consult with your doctor");
+    }
+ 
+ 
+    return 0;
+}
+
+9. **Electric Fan Speed Controller:**
+   Input temperature:
+
+   * < 20°C → “Fan off.”
+   * 20–30°C → “Fan speed: Low.”
+   * 31–40°C → “Fan speed: Medium.”
+   * > 40°C → “Fan speed: High.”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<20){
+        printf("fan 0ff");
+    }
+    else if(n>20 && n<30){
+        printf("fan speed : low");
+    }
+    else if(n>31 && n<40){
+        printf("fan speed : medium");
+    }
+    else{
+        printf("fan speed : high");
+    }
+ 
+    return 0;
+}
+
+10. **Mobile Recharge Plan Selector:**
+    Input amount and print plan:
+
+    * 99 → 28 days / 1.5GB per day
+    * 199 → 56 days / 2GB per day
+    * 299 → 84 days / 2.5GB per day
+    * Others → “Invalid plan.”
+
+
+#include<stdio.h>
+int main(){
+    int price;
+    printf("enter the price");
+    scanf("%d",&price);
+    if(price==99){
+        printf("28 days \n1.5 GB per day");
+ 
+    }
+    else if(price==199){
+        printf("56 days \n2 GB per day");
+    }
+    else if(price==299){
+        printf("84 days \n2.5 GB per day");
+    }
+    else{
+        printf("invalid plain");
+    }
+ 
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+12. **Car Speed Warning System:**
+    Input car speed:
+
+    * < 40 → “Too slow”
+    * 40–80 → “Normal speed”
+    * 81–120 → “Drive carefully”
+    * > 120 → “Over speeding! Fine imposed.”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n<40){
+        printf("to slow");
+ 
+    }
+    else if(n>40 && n<80){
+        printf("normal speed");
+ 
+    }
+    else if(n>81 && n<120){
+        printf("drive carefully");
+    }
+    else{
+        printf("over speeding ! fine imposed");
+    }
+ 
+    return 0;
+}
+
+13. **Mobile Battery Status:**
+    Input battery percentage:
+
+    * 0–20 → “Low Battery”
+    * 21–60 → “Medium Battery”
+    * 61–90 → “High Battery”
+    * 91–100 → “Full Battery”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>0 && n<20){
+        printf("low battery");
+ 
+    }
+    else if(n>21 && n<60){
+        printf("medium battery");
+    }
+    else if(n>61 && n<90){
+        printf("high battery");
+    }
+    else if(n>91 && n<=100){
+        printf("full battery");
+    }
+ 
+    return 0;
+}
+
+14. **Library Fine Calculator:**
+    Input number of days late.
+
+    * 1–5 → ₹2 per day
+    * 6–10 → ₹5 per day
+    * > 10 → ₹10 per day
+    * If >30 → “Membership cancelled”
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>=1 && n<=5){
+        printf("2 rup per day");
+    }
+    else if(n>=6 && n<=10){
+        printf("5 rup per day");
+    }
+    else if(n>=10 && n<=30){
+        printf("10 rup per day");
+    }
+    else {
+        printf("the membership has been canceled");
+    }
+ 
+    return 0;
+}
+
+15. **Coffee Machine Choice:**
+    Input number for coffee type:
+
+    * 1 → Espresso
+    * 2 → Latte
+    * 3 → Cappuccino
+    * 4 → Mocha
+    * Otherwise → “Invalid choice”
+
+#include<stdio.h>
+int main(){
+    int choice;
+    printf("enter the value");
+    scanf("%d",&choice);
+    if(choice==1){
+        printf("espresso");
+    }
+    else if(choice==2){
+        printf("latte");
+    }
+    else if(choice==3){
+        printf("cappuccino");
+    }
+    else if(choice==4){
+        printf("mocho");
+    }
+    else{
+        printf("invalide");
+    }
+ 
+    return 0;
+}
+
+nested if
+Here are some **basic questions of nested if (only)** in C 👇
+---
+
+### 🧩 **Basic Nested If Questions**
+
+1. **Check the largest of three numbers**
+   Write a C program to find the largest among three numbers using nested if statements.
+
+#include<stdio.h>
+int main(){
+    int a,b,c;
+    printf("enter the value");
+    scanf("%d %d %d",&a,&b,&c);
+    if(a>b){
+        if(a>c){
+            printf("%d the largest number ",a);
+        }
+        else{
+            printf("%d the largest number ",c);
+        }
+    }
+    else{
+        if(b>c){
+            printf("%d the largest number",b);
+ 
+ 
+        }
+        else{
+            printf("%d the largest number",c);
+ 
+ 
+        }
+ 
+    }
+ 
+    return 0;
+}
+
+2. **Check if a number is positive, negative, or zero**
+   Use nested if to determine whether a number is positive, negative, or zero.
+
+#include<stdio.h>
+int main(){
+    char a;
+    printf("enter the value");
+    scanf("%c",&a);
+    if(a=='v'){
+        int n;
+        printf("enter the value");
+        scanf("%d",&n);
+        if(n>0){
+            printf("the value is positive");
+        }
+        else if(n<0){
+            printf("the value is negative");
+        }
+        else{
+            printf("the value is zero");
+        }
+    }
+    else{
+        printf("please choice the valis character");
+    }
+ 
+    return 0;
+}
+
+3. **Check if a number is even or odd, and also check if it’s divisible by 5**
+   Example: If even → check if divisible by 5, else print “odd number”.
+
+#include<stdio.h>
+int main(){
+    char n;
+    printf("enter the value");
+    scanf("%c",&n);
+    if(n=='y'){
+        int n;
+        printf("enter the value");
+        scanf("%d",&n);
+        if(n%2==0){
+            if(n%5==0){
+                printf("the number is even and divisible by 5");
+            }
+            else{
+                printf("the number is even but not divisible by 5");
+            }
+        }
+        else{
+            printf("the value is odd");
+        }
+ 
+    }
+    else{
+        printf("please choice the valid character");
+    }
+ 
+    return 0;
+}
+
+4. **Check whether a person is eligible to vote and also check if they are senior citizens**
+   (age ≥ 18 → eligible, then check if age ≥ 60 → senior citizen)
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>=18){
+        if(n>=60){
+            printf("thay are senior citizen");
+        }
+        else{
+            printf("thay are not senior citizen");
+        }
+ 
+ 
+    }
+    else{
+        printf("they are minors");
+    }
+ 
+    return 0;
+}
+
+6. **Check if a student passed**
+   If marks ≥ 40 → “Pass”, and if marks ≥ 75 → “Passed with Distinction”.
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>=40){
+        if(n>=75){
+            printf("passed with distinction");
+        }
+        else{
+            printf("you only pass");
+        }
+    }
+    else{
+        printf("not pass");
+    }
+ 
+    return 0;
+}
+
+7. **Check if a character is an alphabet, then check if it is vowel or consonant**
+   First check if it’s between 'A'-'Z' or 'a'-'z', then check for vowels.
+#include<stdio.h>
+int main(){
+    char a;
+    printf("enter the value");
+    scanf(" %c",&a);
+    if(a>='A' && a<='Z'){
+        char b;
+        printf("enter the value");
+        scanf(" %c",&b);
+        if(b=='a' || b=='e' || b=='i' || b=='o' || b=='u'){
+            printf("so it is a vowel");
+        }
+        else{
+            printf("it is conconent");
+        }
+ 
+    }
+    else{
+        printf("please choice valid character");
+    }
+ 
+    return 0;
+}
+
+8. **Check if a person can apply for a driving license**
+   If age ≥ 18 → check if they have a learning license → eligible.
+
+#include<stdio.h>
+int main(){
+    char a;
+    printf("enter the value");
+    scanf("%c",&a);
+    if(a=='v'){
+        int age;
+        printf("enter the age");
+        scanf("%d",&age);
+        if(age>=18){
+            printf("you are eligable for driving licance");
+        }
+        else{
+            printf("you are not eligible for driving licance ");
+        }
+    }
+    else{
+        printf("please choice valis character");
+    }
+ 
+    return 0;
+}
+
+### ⚙️ **Average Nested If Questions**
+
+1. **Find the greatest among four numbers**
+   Use nested if statements to find the largest number out of four given numbers.
+
+#include<stdio.h>
+int main(){
+    char n;
+    printf("enter the value");
+    scanf("%c",&n);
+    if(n=='v'){
+        int a,b,c,d;
+        printf("enter the value");
+        scanf("%d %d %d %d",&a,&b,&c,&d);
+        if(a>b && a>c && a>d){
+            printf("the a is greater ");
+        }
+        else if(b>a && b>c && b>d){
+            printf("the b is greater");
+        }
+        else if(c>a && c>b && c>d){
+            printf("the c is greater ");
+        }
+        else if(d>a && d>b && d>c){
+            printf("the d is greater ");
+        }
+ 
+    }
+    else{
+        printf("choice only valid character");
+    }
+ 
+    return 0;
+}
+
+2. **Student Grade Calculator**
+   If marks ≥ 90 → Grade A
+   else if marks ≥ 75 → Grade B
+   else if marks ≥ 50 → Grade C
+   else → Fail
+   *(Use nested if to handle ranges properly.)*
+
+#include<stdio.h>
+int main(){
+    char n;
+    printf("enter the value");
+    scanf("%c",&n);
+    if(n=='v'){
+        int a;
+        printf("enter the value");
+        scanf("%d",&a);
+        if(a>=90){
+            printf("grade a");
+ 
+        }
+        else if(a>=75){
+            printf("grade b");
+        }
+        else if(a>=50){
+            printf("grade c");
+        }
+        else{
+            printf("fail");
+        }
+ 
+    }
+    else{
+        printf("please choice valid character");
+    }
+ 
+    return 0;
+}
+
+3. **Electricity Bill Calculation**
+   If units ≤ 100 → ₹1 per unit
+   else if units ≤ 200 → ₹1.5 per unit for next 100 units
+   else → ₹2 per unit for remaining units
+   *(Use nested if to calculate total cost.)*
+#include<stdio.h>
+int main(){
+    char n;
+    printf("enter the value");
+    scanf("%c",&n);
+    if(n=='v'){
+        int a;
+        printf("enter the value");
+        scanf("%d",&a);
+        if(a<=100){
+            printf("1 rupess per unit");
+        }
+        else if(a>=200 && a<=300){
+            printf("1.5 rupess per unit ");
+        }
+        else{
+            printf("2 rupess per unit");
+        }
+ 
+    }
+    else{
+        printf("choice only valid character");
+    }
+ 
+    return 0;
+}
+
+4. **Employee Bonus Program**
+   If employee’s service ≥ 5 years
+   → check if salary > 50000 → give 10% bonus
+   else → give 5% bonus
+   else → no bonus.
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n>=5){
+        int a;
+        printf("enter the value");
+        scanf("%d",&a);
+         if(a>=50000){
+             printf("10 percent bonus");
+         }
+         else if(a>=30000 && a<50000){
+             printf("5 percent bonus");
+         }
+         else{
+             printf("no bonus");
+         }
+ 
+    }
+    else{
+        printf("you have no five years experiance");
+    }
+    return 0;
+}
+
+
+5. **Number Classification**
+   Check if a number is even or odd.
+   If even → check if it’s positive or negative.
+   If odd → check if it’s greater than 100 or not.
+
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n%2==0){
+        printf("the number is even \n");
+        int a;
+        printf("enter the value");
+        scanf("%d",&a);
+        if(a>0){
+            printf("the number is positive");
+        }
+        else {
+            printf("the number is negative");
+        }
+ 
+    }
+    else{
+        printf("the number is odd\n");
+        int b;
+        printf("enter the value");
+        scanf("%d",&b);
+        if(b>100){
+            printf("the value is greater then 100");
+        }
+        else{
+            printf("the value is not greater then 100");
+        }
+ 
+    }
+ 
+ 
+ 
+    return 0;
+}
+
+
+Here’s a **C programming question** based on your idea 👇
+
+Question 1 :
+
+### 💻 **Question: Operation Based on Character Input**
+
+Write a C program that performs different arithmetic operations based on the user’s input character.
+
+* If the user enters **‘a’**, the program should take two numbers and **add** them.
+* If the user enters **‘s’**, it should **subtract** the second number from the first.
+* If the user enters **‘m’**, it should **multiply** the two numbers.
+* If the user enters **‘d’**, it should **divide** the first number by the second.
+* If the user enters **‘o’**, it should find the **modulus (remainder)** of the two numbers.
+
+
+#include<stdio.h>
+int main(){
+    char n;
+    printf("enter the value");
+    scanf("%c",&n);
+    if(n=='a'){
+        int a,b;
+        printf("enter the value");
+        scanf("%d %d",&a,&b);
+        printf("the result %d",a+b);
+    }
+    else if(n=='s'){
+        int a,b;
+        printf("enter the value");
+        scanf("%d %d",&a,&b);
+        printf("the result %d",b-a);
+    }
+    else if(n=='m'){
+        int a,b;
+        printf("enter the value");
+        scanf("%d %d",&a,&b);
+        printf("the result %d",a*b);
+    }
+ 
+    else if(n=='o'){
+        int a,b;
+        printf("enter the value");
+        scanf("%d %d",&a,&b);
+        printf("the result %d",a%b);
+    }
+    else{
+        printf("choice the valid character");
+    }
+    return 0;
+}
+
+
+
+Question 2 :
+
+Here’s a **C programming question** based on your idea 👇
+
+---
+
+### 💻 **Question: Number to Word Converter**
+
+Write a C program that takes a **single integer input (1 to 5)** from the user and prints its **word form**.
+
+* If the user enters **1**, print **“One”**
+* If the user enters **2**, print **“Two”**
+* If the user enters **3**, print **“Three”**
+* If the user enters **4**, print **“Four”**
+* If the user enters **5**, print **“Five”**
+* For any other number, print **“Input not matched”**
+#include<stdio.h>
+int main(){
+    int n;
+    printf("enter the value");
+    scanf("%d",&n);
+    if(n==1){
+        printf("you choice one");
+    }
+    else if(n==2){
+        printf("you choice two");
+    }
+    else if(n==3){
+        printf("you choice three");
+    }
+    else if(n==4){
+        printf("you choice four");
+    }
+    else if(n==5){
+        printf("you choice five");
+    }
+    else{
+        printf("choice only valid number");
+    }
+ 
+ 
+ 
+    return 0;
+}
+
+Question number 3 :
+
+Here’s the **C programming question** you described 👇
+
+---
+
+### 💻 **Question: Even or Odd Checker Based on Character Input**
+
+Write a C program that performs the following tasks:
+
+* If the user enters the character **‘e’**, the program should ask for a number and check whether it is **even** or **not**.
+* If the user enters the character **‘o’**, the program should ask for a number and check whether it is **odd** or **not**.
+* For any other character, display **“Input not matched”**.
+
+
+#include<stdio.h>
+int main(){
+    char n;
+    printf("enter the value");
+    scanf("%c",&n);
+ 
+    if(n=='e'){
+        int a;
+        printf("enter the value");
+        scanf("%d",&a);
+        if(a%2==0){
+            printf("even");
+        }
+        else{
+            printf("not");
+        }
+ 
+    }
+    else if(n=='o'){
+        int b;
+        printf("enter the value");
+        scanf("%d",&b);
+        if(b%2!=0){
+            printf("odd");
+ 
+        }
+        else{
+            printf("not");
+        }
+ 
+    }
+ 
+    else{
+        printf("input not matched");
+    }
+ 
+ 
+    return 0;
+}
+
+
+Question number 4 :
+
+### **Question: Multi-Task Program (Vote, Calculator, and Marksheet)**
+
+Write a C program that performs different tasks based on the character entered by the user.
+
+* If the user inputs **'v'**, ask the user to enter their **age** and check whether they are eligible to vote or not (eligible if age ≥ 18).
+* If the user inputs **'c'**, the program should work as a calculator.
+
+  * Ask the user to input an operator character:
+
+    * **'a'** for addition
+    * **'s'** for subtraction
+    * **'m'** for multiplication
+    * **'d'** for division
+  * Then take two numbers as input and perform the selected operation.
+* If the user inputs **'m'**, create a **marksheet**.
+
+  * Ask the user to enter marks of 3 subjects.
+  * Calculate the total and average marks.
+  * Print the total, average, and grade based on the average marks.
+* If the input character is not **'v'**, **'c'**, or **'m'**, display **"Invalid Input"**.
+
+
+
+#include<stdio.h>
+int main(){
+    char n;
+    printf("enter the value");
+    scanf("%c",&n);
+    if(n=='v'){
+        int age;
+        printf("enter the age");
+        scanf("%d",&age);
+        if(age>=18){
+            printf("you are able for vote");
+        }
+        else{
+            printf("you are not able for vote");
+        }
+    }
+    else if(n=='c'){
+        char choice;
+        printf("enter the character");
+        scanf(" %c",&choice);
+ 
+        if(choice=='a'){
+            int a,b;
+            printf("enter the value");
+            scanf("%d %d",&a,&b);
+            printf("the addition number %d",a+b);
+        }
+        else if(choice=='s'){
+            int c,d;
+            printf("enter the value");
+            scanf("%d %d",&c,&d);
+            printf("the substrected number %d",c-d);
+        }
+        else if(choice=='m'){
+            int f,g;
+            printf("enter the value");
+            scanf("%d %d",&f,&g);
+            printf("the multiplicated number %d",f*g);
+        }
+        else if(choice=='d'){
+            int h,j;
+            printf("enter the value");
+            scanf("%d %d",&h,&j);
+            printf("the divisible number %d",h/j);
+        }
+    }
+    else if(n=='m'){
+        int m,e,s,t;
+        printf("enter the marks");
+        scanf("%d %d %d",&m,&e,&s);
+        t=(m+e+s)/3;
+        printf("the average marks %d",t);
+        if(t>=95 && t<=100){
+            printf("you achive A+");
+        }
+        else if(t>=80 && t<=95){
+            printf("you achive A");
+        }
+        else if(t>=75 && t<=80){
+            printf("you achive B+");
+ 
+        }
+        else{
+            printf("only pass");
+        }
+    }
+ 
+ 
+    return 0;
+}
+
+
